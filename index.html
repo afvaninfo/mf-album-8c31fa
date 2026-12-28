@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Midlaj &amp; Fathima — The Wedding Album</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#123A2E">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/book.css">
+</head>
+<body class="album bookbody">
+
+<header class="booktop">
+  <span class="bt-names">Midlaj &amp; Fathima</span>
+  <span class="bt-meta">27 December 2026 · <span id="btCount">30</span> photographs</span>
+</header>
+
+<main class="bookstage">
+  <button class="edge prev" id="btnPrev" aria-label="Previous page">‹</button>
+  <div class="book closed" id="book"></div>
+  <button class="edge next" id="btnNext" aria-label="Next page">›</button>
+</main>
+
+<footer class="bookfoot">
+  <div class="foot-nav">
+    <button class="mini" id="btnPrev2" aria-label="Previous">‹</button>
+    <span class="pg" id="pgLabel">Cover</span>
+    <button class="mini" id="btnNext2" aria-label="Next">›</button>
+  </div>
+  <div class="foot-right">
+    <span class="hint">Tap a photo to open it</span>
+    <button class="dlbtn" id="dlAll">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3v11m0 0l-4-4m4 4l4-4M4 19h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span id="dlLabel">Download all photos</span>
+    </button>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+  <button class="lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <img id="lbImg" alt="">
+  <button class="lb-next" id="lbNext" aria-label="Next">›</button>
+  <div class="lb-bar">
+    <span id="lbCount">1 / 30</span>
+    <a id="lbDownload" href="#" download>Download this photo</a>
+  </div>
+</div>
+
+<script src="assets/book.js"></script>
+</body>
+</html>
